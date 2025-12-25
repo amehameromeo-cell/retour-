@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Joyeux Noël Gaety 🎄</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #0d1b2a, #1b263b);
+      color: #fff;
+      text-align: center;
+      font-family: 'Arial', sans-serif;
+      padding: 50px;
+    }
+    h1 {
+      font-size: 3em;
+      color: #e63946;
+    }
+    p {
+      font-size: 1.5em;
+      margin-top: 20px;
+    }
+    .snow {
+      background: url('https://i.ibb.co/7WymF1r/snow.gif');
+      height: 200px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎅 Joyeux Noël Gaety 🎄</h1>
+  <p>Que cette fête t’apporte chaleur, joie et magie ✨</p>
+  <div class="snow"></div>
+</body>
+</html>
